@@ -20,7 +20,7 @@
 ### 开源与产品展示
 
 - [**alpha-gtm**](https://github.com/Alpha-FDE/alpha-gtm) — 外贸与出海 GTM 内容生产与线索闭环引擎（Go）
-- [**AlphaFDE-Studio**](https://github.com/Alpha-FDE/AlphaFDE-Studio) — 云谷政策雷达与企业智能匹配系统
+- [**yunguserver**](https://github.com/Alpha-FDE/yunguserver) — 云谷政策雷达与企业智能匹配系统
 - [**aicut**](https://github.com/Alpha-FDE/aicut) — 本地优先、Agent 原生的口播短视频剪辑工作台（产品展示）
 
 更多 FDE 自研产品与开源工具持续入驻，完整矩阵见 [alphafde.cn/products](https://alphafde.cn/products)。

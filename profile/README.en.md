@@ -20,7 +20,7 @@ Our engineers work on site to ship AI agents into real production workflows with
 ### Open Source & Showcases
 
 - [**alpha-gtm**](https://github.com/Alpha-FDE/alpha-gtm) — Cross-border GTM content production and lead-loop engine (Go)
-- [**AlphaFDE-Studio**](https://github.com/Alpha-FDE/AlphaFDE-Studio) — Policy radar and enterprise matching system
+- [**yunguserver**](https://github.com/Alpha-FDE/yunguserver) — Policy radar and enterprise matching system
 - [**aicut**](https://github.com/Alpha-FDE/aicut) — Local-first, agent-native short-form video editing workstation (product showcase)
 
 Full product matrix at [alphafde.cn/products](https://alphafde.cn/products).
