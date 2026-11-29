@@ -17,9 +17,10 @@
 
 工程师直接驻场，把智能体系统落进真实业务流程，源码与数据留在企业自有环境；这个组织用于集中开源我们在 FDE 一线交付中沉淀的工具与产品。
 
-### 开源项目
+### 开源与产品展示
 
 - [**alpha-gtm**](https://github.com/Alpha-FDE/alpha-gtm) — 外贸与出海 GTM 内容生产与线索闭环引擎（Go）
 - [**AlphaFDE-Studio**](https://github.com/Alpha-FDE/AlphaFDE-Studio) — 云谷政策雷达与企业智能匹配系统
+- [**aicut**](https://github.com/Alpha-FDE/aicut) — 本地优先、Agent 原生的口播短视频剪辑工作台（产品展示）
 
 更多 FDE 自研产品与开源工具持续入驻，完整矩阵见 [alphafde.cn/products](https://alphafde.cn/products)。
