@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/alpha-red-logo.svg" width="76" height="76" alt="AlphaFDE" />
+  <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/alpha-logo.jpg" width="76" height="76" alt="AlphaFDE" />
 </p>
 
 <h2 align="center">AlphaFDE</h2>
