@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://alphafde.cn"><img src="https://img.shields.io/static/v1?label=website&message=alphafde.cn&labelColor=333333&color=666666" alt="alphafde.cn"></a>
   <a href="https://github.com/Alpha-FDE/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-666666?labelColor=333333" alt="Apache-2.0"></a>
-  <a href="https://github.com/AlphaFDE/antigravity-agent-protocol/stargazers"><img src="https://img.shields.io/github/stars/AlphaFDE/antigravity-agent-protocol?label=antigravity&labelColor=333333&color=666666" alt="antigravity-agent-protocol stars"></a>
+  <a href="https://github.com/AlphaFDE/antigravity-agent-protocol"><img src="https://img.shields.io/github/stars/AlphaFDE/antigravity-agent-protocol?label=antigravity&labelColor=333333&color=666666" alt="antigravity-agent-protocol stars"></a>
 </p>
 
 <p align="center">
