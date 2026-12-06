@@ -21,7 +21,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/aicut">
-        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-aicut.jpg" width="100%" alt="AICUT" />
+        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-aicut.png" width="100%" alt="AICUT" />
       </a>
       <br />
       <strong><a href="https://github.com/Alpha-FDE/aicut">AICUT</a></strong> · <code>Closed Source</code>
