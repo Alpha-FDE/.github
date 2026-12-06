@@ -82,45 +82,11 @@
   </tr>
 </table>
 
-## Public Gateway and Industry Tool Matrix
+## Public Agent Frameworks & Industry Tools
 
-The following gateway components and industry modules are distilled from frontline delivery work and maintained in public repositories (kept in sync with the engineering matrix on [@AlphaFDE](https://github.com/AlphaFDE)'s personal account):
+Reusable agent frameworks and industry utilities distilled from real-world delivery, maintained publicly alongside [@AlphaFDE](https://github.com/AlphaFDE):
 
-### Model Access Gateways (2API)
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="28%" align="left">Repository</th>
-      <th width="12%" align="left">Language</th>
-      <th width="60%" align="left">Description<img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/logo.svg" width="1260" height="0" alt="" /></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/dumate2api">dumate2api</a></td>
-      <td>Python</td>
-      <td>Baidu DuMate desktop client to standard OpenAI-compatible gateway (personal and enterprise editions)</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/qwenwork2api">qwenwork2api</a></td>
-      <td>Python</td>
-      <td>Tongyi Qianwen office client to standard OpenAI-compatible gateway</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/raccoon2api">raccoon2api</a></td>
-      <td>Python</td>
-      <td>SenseTime Raccoon desktop client to standard OpenAI-compatible gateway</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/agy2api">agy2api</a></td>
-      <td>JavaScript</td>
-      <td>High-availability multi-account pool with OpenAI and Responses API routing</td>
-    </tr>
-  </tbody>
-</table>
-
-### Agent Orchestration and Desktop Execution
+### Agent Orchestration & Desktop Execution
 
 <table width="100%">
   <thead>
@@ -149,7 +115,7 @@ The following gateway components and industry modules are distilled from frontli
   </tbody>
 </table>
 
-### Industrial and Business Tools
+### Industrial & Business Utilities
 
 <table width="100%">
   <thead>

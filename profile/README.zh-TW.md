@@ -82,43 +82,9 @@
   </tr>
 </table>
 
-## 開源閘道與產業工具矩陣
+## 開源智能體與產業工具矩陣
 
-以下閘道元件與產業模組沉澱自一線交付，均以公開儲存庫維護（與 [@AlphaFDE](https://github.com/AlphaFDE) 個人帳號的工程矩陣連動）：
-
-### 模型統一接入（2API 閘道）
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="28%" align="left">儲存庫</th>
-      <th width="12%" align="left">語言</th>
-      <th width="60%" align="left">說明<img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/logo.svg" width="1260" height="0" alt="" /></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/dumate2api">dumate2api</a></td>
-      <td>Python</td>
-      <td>百度 DuMate 桌面端轉標準 OpenAI 相容閘道（個人版／企業版）</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/qwenwork2api">qwenwork2api</a></td>
-      <td>Python</td>
-      <td>通義千問辦公端轉標準 OpenAI 相容閘道</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/raccoon2api">raccoon2api</a></td>
-      <td>Python</td>
-      <td>商湯小浣熊桌面端轉標準 OpenAI 相容閘道</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/agy2api">agy2api</a></td>
-      <td>JavaScript</td>
-      <td>高可用多帳號池與 OpenAI / Responses API 路由閘道</td>
-    </tr>
-  </tbody>
-</table>
+以下工具與協定元件沉澱自一線交付，皆以公開儲存庫維護（與 [@AlphaFDE](https://github.com/AlphaFDE) 個人帳號的工程矩陣連動）：
 
 ### 智慧體協同與桌面執行
 

@@ -82,43 +82,9 @@
   </tr>
 </table>
 
-## 开源网关与行业工具矩阵
+## 开源智能体与行业工具矩阵
 
-以下网关组件与行业模块沉淀自一线交付，均以公开仓库维护（与 [@AlphaFDE](https://github.com/AlphaFDE) 个人账号的工程矩阵联动）：
-
-### 模型统一接入（2API 网关）
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="28%" align="left">仓库</th>
-      <th width="12%" align="left">语言</th>
-      <th width="60%" align="left">说明<img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/logo.svg" width="1260" height="0" alt="" /></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/dumate2api">dumate2api</a></td>
-      <td>Python</td>
-      <td>百度 DuMate 桌面端转标准 OpenAI 兼容网关（个人版/企业版）</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/qwenwork2api">qwenwork2api</a></td>
-      <td>Python</td>
-      <td>通义千问办公端转标准 OpenAI 兼容网关</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/raccoon2api">raccoon2api</a></td>
-      <td>Python</td>
-      <td>商汤小浣熊桌面端转标准 OpenAI 兼容网关</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/AlphaFDE/agy2api">agy2api</a></td>
-      <td>JavaScript</td>
-      <td>高可用多账号池与 OpenAI / Responses API 路由网关</td>
-    </tr>
-  </tbody>
-</table>
+以下工具与协议组件沉淀自一线交付，均以公开仓库维护（与 [@AlphaFDE](https://github.com/AlphaFDE) 个人账号的工程矩阵联动）：
 
 ### 智能体协同与桌面执行
 
