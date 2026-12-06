@@ -48,7 +48,7 @@
       <br />
       <strong><a href="https://github.com/Alpha-FDE/alpha-gtm">Alpha GTM</a></strong>
       <br />
-      Cross-border GTM multilingual content &amp; lead-loop engine (Go)
+      Cross-border GTM multilingual content &amp; lead-loop engine
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/yunguserver">

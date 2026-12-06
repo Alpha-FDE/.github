@@ -48,7 +48,7 @@
       <br />
       <strong><a href="https://github.com/Alpha-FDE/alpha-gtm">Alpha GTM</a></strong>
       <br />
-      外貿出海 GTM 多語系內容生產與線索閉環引擎（Go）
+      外貿出海 GTM 多語系內容生產與線索閉環引擎
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/yunguserver">
