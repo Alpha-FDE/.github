@@ -1,5 +1,7 @@
+<!-- Images intentionally use www.github.com/.../raw/... so GitHub rewrites them through Camo (camo.githubusercontent.com). raw.githubusercontent.com is unreachable or intermittently 503 on some mainland-China networks; do not switch these back. -->
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/alpha-logo.jpg" width="64" height="64" alt="AlphaFDE" />
+  <img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/alpha-logo.jpg" width="64" height="64" alt="AlphaFDE" />
 </p>
 
 <h2 align="center">AlphaFDE · Alpha Frontier Deployment Engineering</h2>
@@ -23,7 +25,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/aicut">
-        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-aicut.png" width="100%" alt="AICUT" />
+        <img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/preview-aicut.png" width="100%" alt="AICUT" />
       </a>
       <br />
       <strong><a href="https://github.com/Alpha-FDE/aicut">AICUT</a></strong>
@@ -32,7 +34,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/alpha-nexus">
-        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-alpha-nexus.png" width="100%" alt="Alpha-Nexus" />
+        <img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/preview-alpha-nexus.png" width="100%" alt="Alpha-Nexus" />
       </a>
       <br />
       <strong><a href="https://github.com/Alpha-FDE/alpha-nexus">Alpha-Nexus</a></strong>
@@ -43,7 +45,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/alpha-gtm">
-        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-alpha-gtm.png" width="100%" alt="Alpha GTM" />
+        <img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/preview-alpha-gtm.png" width="100%" alt="Alpha GTM" />
       </a>
       <br />
       <strong><a href="https://github.com/Alpha-FDE/alpha-gtm">Alpha GTM</a></strong>
@@ -52,7 +54,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/yunguserver">
-        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-yunguserver.png" width="100%" alt="YunguServer" />
+        <img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/preview-yunguserver.png" width="100%" alt="YunguServer" />
       </a>
       <br />
       <strong><a href="https://github.com/Alpha-FDE/yunguserver">YunguServer</a></strong>
@@ -63,7 +65,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/alpha-studio">
-        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-alpha-studio.png" width="100%" alt="Alpha Studio" />
+        <img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/preview-alpha-studio.png" width="100%" alt="Alpha Studio" />
       </a>
       <br />
       <strong><a href="https://github.com/Alpha-FDE/alpha-studio">Alpha Studio</a></strong>
@@ -72,7 +74,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Alpha-FDE/alpha-enterprise-ai">
-        <img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/preview-enterprise-ai.png" width="100%" alt="Enterprise AI" />
+        <img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/preview-enterprise-ai.png" width="100%" alt="Enterprise AI" />
       </a>
       <br />
       <strong><a href="https://github.com/Alpha-FDE/alpha-enterprise-ai">Enterprise AI</a></strong>
@@ -93,7 +95,7 @@ Reusable agent frameworks and industry utilities distilled from real-world deliv
     <tr>
       <th width="28%" align="left">Repository</th>
       <th width="12%" align="left">Language</th>
-      <th width="60%" align="left">Description<img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/logo.svg" width="1260" height="0" alt="" /></th>
+      <th width="60%" align="left">Description<img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/logo.svg" width="1260" height="0" alt="" /></th>
     </tr>
   </thead>
   <tbody>
@@ -122,7 +124,7 @@ Reusable agent frameworks and industry utilities distilled from real-world deliv
     <tr>
       <th width="28%" align="left">Repository</th>
       <th width="12%" align="left">Language</th>
-      <th width="60%" align="left">Description<img src="https://raw.githubusercontent.com/Alpha-FDE/.github/main/profile/assets/logo.svg" width="1260" height="0" alt="" /></th>
+      <th width="60%" align="left">Description<img src="https://www.github.com/Alpha-FDE/.github/raw/main/profile/assets/logo.svg" width="1260" height="0" alt="" /></th>
     </tr>
   </thead>
   <tbody>
